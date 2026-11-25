@@ -1,0 +1,9 @@
+node_modules/
+npm-global/
+HF_Cache/
+models/
+data/
+*.safetensors
+*.ckpt
+*.pth
+.env
