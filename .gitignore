@@ -75,3 +75,12 @@ cache/
 .DS_Store
 Thumbs.db
 desktop.ini
+
+# Local AI models and project data
+AI_Models/
+ImageGeneration/
+n8n-data/
+npm-global/
+
+# Renderer logs
+renderer_log*.txt
