@@ -1,9 +1,77 @@
-node_modules/
-npm-global/
-HF_Cache/
-models/
-data/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+ImageGeneration/.venv/
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+secrets/
+credentials/
+token.json
+
+# Generated videos
+Videos/
+*.mp4
+*.mov
+*.avi
+*.mkv
+
+# Generated audio
+Audio/
+*.wav
+*.mp3
+*.aac
+
+# Generated images and visual assets
+Images/
+ImageGeneration/output/
+ImageGeneration/outputs/
+*.png
+*.jpg
+*.jpeg
+*.webp
+
+# Generated scripts and prompts
+Scripts/
+VisualPrompts/
+*.srt
+*.vtt
+
+# Model files and downloaded checkpoints
 *.safetensors
 *.ckpt
+*.onnx
+*.pt
 *.pth
-.env
+*.bin
+models/
+checkpoints/
+
+# Runtime logs and progress
+*.log
+image_progress.json
+progress.json
+temp/
+tmp/
+cache/
+
+# IDE and editor files
+.vscode/
+.idea/
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
