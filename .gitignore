@@ -10,6 +10,8 @@ venv/
 env/
 ENV/
 ImageGeneration/.venv/
+ImageGeneration/Models/
+ImageGeneration/Prompts/
 
 # Environment variables and secrets
 .env
@@ -35,7 +37,8 @@ Audio/
 *.aac
 
 # Generated images and visual assets
-Images/
+Visuals/
+Videos/
 ImageGeneration/output/
 ImageGeneration/outputs/
 *.png
@@ -78,7 +81,7 @@ desktop.ini
 
 # Local AI models and project data
 AI_Models/
-ImageGeneration/
+ImageGeneration/Models
 n8n-data/
 npm-global/
 
